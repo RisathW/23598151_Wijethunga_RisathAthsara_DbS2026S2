@@ -1,0 +1,203 @@
+country_id,country_name,region_id
+1,Afghanistan,18
+2,Albania,21
+3,Algeria,6
+4,Andorra,21
+5,Angola,8
+6,Antigua and Barbuda,11
+7,Argentina,13
+8,Armenia,19
+9,Aruba,11
+10,Australia,24
+11,Austria,22
+12,Azerbaijan,19
+13,Bahamas,11
+14,Bahrain,19
+15,Bangladesh,18
+16,Barbados,11
+17,Belarus,23
+18,Belgium,22
+19,Belize,12
+20,Benin,10
+21,Bhutan,18
+22,Bolivia,13
+23,Bosnia and Herzegovina,21
+24,Botswana,9
+25,Brazil,13
+26,Brunei,17
+27,Bulgaria,23
+28,Burkina Faso,10
+29,Burundi,7
+30,Cambodia,17
+31,Cameroon,8
+32,Canada,14
+33,Cape Verde,10
+34,Central African Republic,8
+35,Chad,8
+36,Chile,13
+37,China,16
+38,Colombia,13
+39,Comoros,7
+40,Congo,8
+41,Costa Rica,12
+42,Cote d'Ivoire,10
+43,Croatia,21
+44,Cuba,11
+45,Cyprus,19
+46,Czech Republic,23
+47,Democratic Republic of the Congo,8
+48,Denmark,20
+49,Djibouti,7
+50,Dominica,11
+51,Dominican Republic,11
+52,Ecuador,13
+53,Egypt,6
+54,El Salvador,12
+55,Equatorial Guinea,8
+56,Eritrea,7
+57,Estonia,20
+58,Eswatini,9
+59,Ethiopia,7
+60,Fiji,25
+61,Finland,20
+62,France,22
+63,Gabon,8
+64,Gambia,10
+65,Georgia,19
+66,Germany,22
+67,Ghana,10
+68,Greece,21
+69,Grenada,11
+70,Guam,26
+71,Guatemala,12
+72,Guinea,10
+73,Guinea-Bissau,10
+74,Guyana,13
+75,Haiti,11
+76,Honduras,12
+77,Hong Kong,16
+78,Hungary,23
+79,Iceland,20
+80,India,18
+81,Indonesia,17
+82,Iran,18
+83,Iraq,19
+84,Ireland,20
+85,Isle of Man,20
+86,Israel,19
+87,Italy,21
+88,Jamaica,11
+89,Japan,16
+90,Jordan,19
+91,Kazakhstan,15
+92,Kenya,7
+93,Kiribati,26
+94,Kosovo,21
+95,Kuwait,19
+96,Kyrgyzstan,15
+97,Laos,17
+98,Latvia,20
+99,Lebanon,19
+100,Lesotho,9
+101,Liberia,10
+102,Libya,6
+103,Liechtenstein,22
+104,Lithuania,20
+105,Luxembourg,22
+106,Madagascar,7
+107,Malawi,7
+108,Malaysia,17
+109,Maldives,18
+110,Mali,10
+111,Malta,21
+112,Marshall Islands,26
+113,Mauritania,10
+114,Mauritius,7
+115,Mexico,12
+116,Micronesia,26
+117,Moldova,23
+118,Monaco,22
+119,Mongolia,16
+120,Montenegro,21
+121,Morocco,6
+122,Mozambique,7
+123,Myanmar,17
+124,Namibia,9
+125,Nauru,26
+126,Nepal,18
+127,Netherlands,22
+128,Netherlands Antilles,11
+129,New Zealand,24
+130,Nicaragua,12
+131,Niger,10
+132,Nigeria,10
+133,North Korea,16
+134,North Macedonia,21
+135,Norway,20
+136,Oman,19
+137,Pakistan,18
+138,Palau,26
+139,Palestine,19
+140,Panama,12
+141,Papua New Guinea,25
+142,Paraguay,13
+143,Peru,13
+144,Philippines,17
+145,Poland,23
+146,Portugal,21
+147,Qatar,19
+148,Romania,23
+149,Russia,23
+150,Rwanda,7
+151,Saint Barthelemy,11
+152,Saint Kitts and Nevis,11
+153,Saint Lucia,11
+154,Saint Vincent and the Grenadines,11
+155,Samoa,27
+156,San Marino,21
+157,Sao Tome and Principe,8
+158,Saudi Arabia,19
+159,Senegal,10
+160,Serbia,21
+161,Seychelles,7
+162,Sierra Leone,10
+163,Singapore,17
+164,Slovakia,23
+165,Slovenia,21
+166,Solomon Islands,25
+167,Somalia,7
+168,South Africa,9
+169,South Korea,16
+170,South Sudan,7
+171,Spain,21
+172,Sudan,6
+173,Suriname,13
+174,Sweden,20
+175,Switzerland,22
+176,Syria,19
+177,Taiwan,16
+178,Tajikistan,15
+179,Tanzania,7
+180,Thailand,17
+181,Timor-Leste,17
+182,Togo,10
+183,Tonga,27
+184,Trinidad and Tobago,11
+185,Tunisia,6
+186,Turkey,19
+187,Turkmenistan,15
+188,Tuvalu,27
+189,Uganda,7
+190,Ukraine,23
+191,United Arab Emirates,19
+192,United Kingdom,20
+193,United States,14
+194,Uruguay,13
+195,Uzbekistan,15
+196,Vanuatu,25
+197,Vatican City,21
+198,Venezuela,13
+199,Vietnam,17
+200,Yemen,19
+201,Zambia,7
+202,Zimbabwe,7

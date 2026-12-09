@@ -1,0 +1,28 @@
+region_id,region_name,region_level,parent_region_id
+1,Africa,CONTINENT,
+2,Americas,CONTINENT,
+3,Asia,CONTINENT,
+4,Europe,CONTINENT,
+5,Oceania,CONTINENT,
+6,Northern Africa,SUBREGION,1
+7,Eastern Africa,SUBREGION,1
+8,Middle Africa,SUBREGION,1
+9,Southern Africa,SUBREGION,1
+10,Western Africa,SUBREGION,1
+11,Caribbean,SUBREGION,2
+12,Central America,SUBREGION,2
+13,South America,SUBREGION,2
+14,Northern America,SUBREGION,2
+15,Central Asia,SUBREGION,3
+16,Eastern Asia,SUBREGION,3
+17,South-eastern Asia,SUBREGION,3
+18,Southern Asia,SUBREGION,3
+19,Western Asia,SUBREGION,3
+20,Northern Europe,SUBREGION,4
+21,Southern Europe,SUBREGION,4
+22,Western Europe,SUBREGION,4
+23,Eastern Europe,SUBREGION,4
+24,Australia and New Zealand,SUBREGION,5
+25,Melanesia,SUBREGION,5
+26,Micronesia,SUBREGION,5
+27,Polynesia,SUBREGION,5

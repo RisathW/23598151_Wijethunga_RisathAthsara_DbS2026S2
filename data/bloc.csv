@@ -1,0 +1,8 @@
+bloc_id,bloc_code,bloc_name,bloc_type
+1,SAARC,South Asian Association for Regional Cooperation,REGIONAL
+2,ASEAN,Association of Southeast Asian Nations,REGIONAL
+3,BIMSTEC,Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation,REGIONAL
+4,EU,European Union,POLITICAL-ECONOMIC
+5,GCC,Gulf Cooperation Council,REGIONAL
+6,G20,Group of Twenty (member countries),ECONOMIC FORUM
+7,Commonwealth,Commonwealth of Nations,POLITICAL

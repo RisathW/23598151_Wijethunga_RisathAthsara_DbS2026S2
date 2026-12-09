@@ -1,0 +1,36 @@
+Commands for the project (run inside the project folder)
+
+1. Start MySQL
+$ sudo mysql
+
+2. Create the tables and load the data (Part 2)
+mysql> SOURCE Tables.sql;
+mysql> SOURCE Values.sql;
+mysql> USE Wijethunga_23598151;
+mysql> SELECT COUNT(*) FROM arrival_record;     -- 700
+
+3. Part 4 procedures, triggers and views
+mysql> SOURCE Procedures.sql;
+mysql> SOURCE Triggers.sql;
+mysql> SOURCE Views.sql;
+
+4. Part 3 queries
+mysql> SOURCE Queries.sql;
+
+5. Test and demo scripts (they leave the data unchanged)
+mysql> SOURCE Constraints.sql;     -- Part 2b: every constraint / trigger rule is tried
+mysql> SOURCE Advanced.sql;        -- Part 4: procedures, triggers, views, indexes
+mysql> SOURCE Transactions.sql;    -- Part 6a: COMMIT, ROLLBACK, trigger in a transaction
+mysql> exit
+
+6. Part 5 Java program
+$ javac Main.java
+$ java -cp .:lib/mysql-connector-j-8.4.0.jar Main --user student
+
+7. Reset before running again (Tables.sql drops and re-creates the database)
+$ sudo mysql
+mysql> SOURCE Tables.sql;
+mysql> SOURCE Values.sql;
+mysql> SOURCE Procedures.sql;
+mysql> SOURCE Triggers.sql;
+mysql> SOURCE Views.sql;

@@ -1,0 +1,15 @@
+Original source files (SLTDA - Sri Lanka Tourism Development Authority)
+Page: https://sltda.gov.lk/en/tourist-arrivals-from-all-countries   (retrieved 2026-10-14)
+
+2018: 1f57ba68a4949cbc2d4588b17429dfb7.xlsx
+2019: 914838f70eff587cef760526192b272b.xlsx
+2020: Tourist Arrivals - 20203945423401.xlsx
+2021: Tourist Arrival - January to December 2021549178717.xlsx
+2022: Tourist Arrivals All Countries - 2022(Jan - Dec)862066154.xlsx
+2023: All Countries 2023 ( Jan _ Dec).xlsx
+2024: All-Countries-2024-Jan-Dec.xlsx
+2025: All_Countries_Jan_ Dec_ 2025 Final.xlsx
+2026: All_Countries_Jan-Sep _2026.xlsx
+
+Files are unmodified copies of the downloaded workbooks. src_xlsx/<year>.xlsx holds the same files
+under short names, which build/build_data.py reads.
